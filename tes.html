@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Struktur Kelas X.1</title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    body {
+        background: linear-gradient(#000000aa, #000000aa),
+            url('https://i.ibb.co.com/SXm6wc7X/495e12fedac631f2a4e83111505c9d0c.jpg') center/cover fixed;
+        margin: 0;
+        padding: 20px;
+        font-family: "Poppins", sans-serif;
+        text-align: center;
+        color: white;
+        animation: fadeIn 1.2s ease-out;
+        overflow-x: hidden;
+    }
+
+    * { user-select: none; }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    h1 {
+        margin: 10px 0 25px;
+        font-size: 34px;
+        font-weight: 700;
+        text-shadow: 0 0 12px #000, 0 0 18px #000;
+        animation: float 4s ease-in-out infinite;
+        letter-spacing: 1px;
+    }
+
+    @keyframes float {
+        0% {transform: translateY(0);}
+        50% {transform: translateY(-6px);}
+        100% {transform: translateY(0);}
+    }
+
+    /* BOX PREMIUM Diperbesar */
+    .box {
+        width: 220px;  /* diperbesar dari 185px */
+        background: rgba(255,255,255,0.12);
+        border: 2px solid rgba(255,255,255,0.4);
+        border-radius: 18px;
+        padding: 12px;
+        box-shadow: 0 0 25px rgba(255,255,255,0.19), 0 0 22px #000 inset;
+        backdrop-filter: blur(6px);
+        animation: fadeIn 1s ease-out, float 5s ease-in-out infinite;
+        transition: transform .3s, box-shadow .3s;
+    }
+
+    .box:hover {
+        transform: translateY(-10px) scale(1.06);
+        box-shadow: 0 0 35px rgba(255,255,255,0.35), 0 0 30px gold inset;
+        border-color: gold;
+    }
+
+    .box img {
+        width: 100%;
+        height: 220px; /* diperbesar dari 180px */
+        object-fit: cover;
+        border-radius: 12px;
+        padding: 8px;
+        background: url('https://i.ibb.co.com/xqrCc4Ky/0b424bfc25e7085db930839f2fa51ab2.jpg');
+        background-size: cover;
+        border: 3px solid #e4d5a7;
+        box-shadow: 0 0 12px gold;
+    }
+
+    /* Wali kelas diperbesar */
+    .wali {
+        width: 280px;
+    }
+    .wali img {
+        height: 300px !important;
+    }
+
+    h3 {
+        margin: 8px 0 2px;
+        font-size: 18px;
+        font-weight: 700;
+        color: #fff;
+        text-shadow: 0 0 4px #000, 1px 1px 0 #000;
+    }
+
+    p {
+        margin: 0;
+        opacity: 0.95;
+        font-size: 14px;
+        text-shadow: 0 0 5px #000;
+    }
+
+    .grid2 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        place-items: center;
+        max-width: 600px; /* sedikit diperbesar */
+        margin: auto;
+    }
+
+    .arrow-down {
+        width: 2px;
+        height: 45px;
+        background: white;
+        margin: 20px auto;
+        position: relative;
+        animation: float 3s ease-in-out infinite;
+        box-shadow: 0 0 10px white;
+    }
+    .arrow-down::after {
+        content: "";
+        width: 14px;
+        height: 14px;
+        border-left: 3px solid white;
+        border-bottom: 3px solid white;
+        position: absolute;
+        bottom: -6px;
+        left: 50%;
+        transform: translateX(-50%) rotate(-45deg);
+    }
+
+    table {
+        width: 90%;
+        margin: 35px auto;
+        border-collapse: collapse;
+        background: rgba(255,255,255,0.14);
+        backdrop-filter: blur(7px);
+        border-radius: 15px;
+        overflow: hidden;
+        color: white;
+        font-size: 16px;
+        animation: fadeIn 1.5s ease-out;
+        box-shadow: 0 0 25px rgba(255,255,255,0.25);
+    }
+
+    table th {
+        padding: 12px;
+        background: rgba(0,0,0,0.45);
+        font-size: 18px;
+        border-bottom: 2px solid gold;
+        text-shadow: 0 0 6px #000;
+    }
+
+    table td {
+        padding: 12px;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+        text-shadow: 0 0 4px #000;
+    }
+
+    #topBtn {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        width: 55px;
+        height: 55px;
+        background: rgba(255,215,0,0.8);
+        border-radius: 50%;
+        border: 3px solid white;
+        backdrop-filter: blur(4px);
+        cursor: pointer;
+        box-shadow: 0 0 20px gold, 0 0 12px white inset;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 28px;
+        color: black;
+        transition: .3s;
+        z-index: 999;
+    }
+    #topBtn:hover {
+        transform: scale(1.18);
+        box-shadow: 0 0 30px gold, 0 0 18px white inset;
+    }
+</style>
+</head>
+<body>
+
+<h1>Struktur Kelas X.1</h1>
+
+<!-- FOTO BERSAMA KELAS -->
+<div class="box" style="margin:auto; width:90%; max-width:750px;">
+    <img src="https://i.ibb.co.com/Y78BK2Kb/acd87c137bb7d79295a8890c7f93b52c.jpg" style="height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:12px; border:3px solid #e4d5a7; box-shadow:0 0 12px gold;">
+    <h3>Foto Bersama Kelas X.1</h3>
+    <p>Seluruh Siswa dan Wali Kelas</p>
+</div>
+
+<!-- WALI KELAS -->
+<div class="box wali" style="margin:auto;">
+    <img src="https://i.ibb.co.com/TxqTBB59/153f3d82098614655741d4af580378b2.jpg">
+    <h3>Ibu Wali Kelas</h3>
+    <p>Wali Kelas</p>
+</div>
+
+<div class="arrow-down"></div>
+
+<!-- PERANGKAT KELAS -->
+<h1 style="font-size:26px;">Perangkat Kelas</h1>
+
+<div class="grid2">
+    <div class="box"><img src="https://i.ibb.co.com/dwvfmhwT/6f9a2f08f6e50f337c6f3b58ae4fdb25.jpg"><h3>Raka</h3><p>Ketua Kelas</p></div>
+    <div class="box"><img src="https://i.ibb.co.com/dwvfmhwT/6f9a2f08f6e50f337c6f3b58ae4fdb25.jpg"><h3>Davin</h3><p>Wakil Ketua</p></div>
+    <div class="box"><img src="https://i.ibb.co.com/vCty7YWm/077942a1bf5332cf557222f81286cf73.jpg"><h3>Nayla</h3><p>Sekretaris</p></div>
+    <div class="box"><img src="https://i.ibb.co.com/vCty7YWm/077942a1bf5332cf557222f81286cf73.jpg"><h3>Salsa</h3><p>Wakil Sekretaris</p></div>
+    <div class="box"><img src="https://i.ibb.co.com/dwvfmhwT/6f9a2f08f6e50f337c6f3b58ae4fdb25.jpg"><h3>Bagas</h3><p>Bendahara</p></div>
+    <div class="box"><img src="https://i.ibb.co.com/vCty7YWm/077942a1bf5332cf557222f81286cf73.jpg"><h3>Mira</h3><p>Wakil Bendahara</p></div>
+</div>
+
+<div class="arrow-down"></div>
+
+<!-- DAFTAR SISWA -->
+<h1 style="font-size:26px;">Daftar Siswa</h1>
+
+<div class="grid2">
+    <!-- 1–32 siswa, sama layout tapi box lebih besar -->
+    <div class="box"><img src="https://i.ibb.co.com/dwvfmhwT/6f9a2f08f6e50f337c6f3b58ae4fdb25.jpg"><h3>Rafi</h3><p>Siswa</p></div>
+    <div class="box"><img src="https://i.ibb.co.com/vCty7YWm/077942a1bf5332cf557222f81286cf73.jpg"><h3>Tiara</h3><p>Siswa</p></div>
+    <div class="box"><img src="https://i.ibb.co.com/dwvfmhwT/6f9a2f08f6e50f337c6f3b58ae4fdb25.jpg"><h3>Gilang</h3><p>Siswa</p></div>
+    <div class="box"><img src="https://i.ibb.co.com/vCty7YWm/077942a1bf5332cf557222f81286cf73.jpg"><h3>Syifa</h3><p>Siswa</p></div>
+    <div class="box"><img src="https://i.ibb.co.com/dwvfmhwT/6f9a2f08f6e50f337c6f3b58ae4fdb25.jpg"><h3>Dimas</h3><p>Siswa</p></div>
+    <div class="box"><img src="https://i.ibb.co.com/vCty7YWm/077942a1bf5332cf557222f81286cf73.jpg"><h3>Alya</h3><p>Siswa</p></div>
+    <!-- dst 32 siswa... -->
+</div>
+
+<table>
+    <tr><th>Hari</th><th>Nama Petugas</th></tr>
+    <tr><td>Senin</td><td>Rafi, Syifa, Bagas</td></tr>
+    <tr><td>Selasa</td><td>Gilang, Tiara, Mira</td></tr>
+    <tr><td>Rabu</td><td>Dimas, Alya, Fara</td></tr>
+    <tr><td>Kamis</td><td>Fahri, Salsa, Zahra</td></tr>
+    <tr><td>Jumat</td><td>Tegar, Nayla, Dinda</td></tr>
+</table>
+
+<div id="topBtn" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑</div>
+
+</body>
+</html>
